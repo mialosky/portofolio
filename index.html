@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Fahmi · Portfolio Kreatif</title>
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- navbar playful -->
+  <div class="navbar">
+    <div class="logo hand-drawn">✨ fahmi.space ✨</div>
+    <ul class="nav-links">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#karya">Proyek</a></li>
+      <li><a href="#tentang">Tentangku</a></li>
+      <li><a href="#kontak">Kenalan yuk</a></li>
+    </ul>
+  </div>
+
+  <!-- hero section dengan FOTO + 3 MOTTO -->
+  <div id="beranda" class="hero">
+    <div class="hero-text">
+      <div class="hero-badge hand-drawn">✨ Network/Software Engineer in progress ✨</div>
+      <h1><span class="highlight">Fahmi Amrullah</span></h1>
+      
+      <!-- 3 MOTTO KATA -->
+      <div class="motto-container">
+        <span class="motto-badge">💻 IT</span>
+        <span class="motto-badge">🎬 MEDIA</span>
+        <span class="motto-badge">⚡ ENTHUSIAST</span>
+      </div>
+      
+      <div class="typing hand-drawn">⚡ dari Siswa SMK → IT Support ⚡</div>
+      <div class="hero-desc">
+        <i class="fas fa-wifi" style="color:#E67E22;"></i>  Pelajar SMK & pejuang routing, dan troubleshooting yang suka ngopi sambil ngoding config.
+      </div>
+      <div class="btn-group">
+        <a href="#karya" class="btn-primary"><i class="fas fa-arrow-down"></i> Lihat proyekku</a>
+        <a href="#kontak" class="btn-outline"><i class="fas fa-comment"></i> Kenalan yuk</a>
+      </div>
+    </div>
+    
+    <!-- FOTO PROFIL (tanpa background) -->
+    <div class="hero-photo">
+      <img src="profile2.jpeg" alt="Fahmi Amrullah" class="profile-img">
+    </div>
+  </div>
+
+  <!-- skills -->
+  <div>
+    <h2 class="section-title">🧰 amunisi keahlian</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="fas fa-network-wired"></i> Database</div>
+      <div class="skill-card"><i class="fas fa-desktop"></i> IT Support & Media</div>
+      <div class="skill-card"><i class="fas fa-terminal"></i> Cisco basics</div>
+      <div class="skill-card"><i class="fas fa-cloud"></i> Cloud AWS</div>
+      <div class="skill-card"><i class="fas fa-code"></i> HTML/CSS(UI/UX)</div>
+      <div class="skill-card"><i class="fas fa-plug"></i> MikroTik (pemula)</div>
+    </div>
+  </div>
+
+  <!-- Galeri proyek -->
+  <div id="karya">
+    <h2 class="section-title">📸 proyek</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-server"></i></div>
+        <h3>Simulasi Routing</h3>
+        <p>Topologi sederhana pakai Cisco Packet Tracer. Latihan static route & VLAN.</p>
+        <span class="tag">#cisco</span>
+        <span class="tag">#lab</span>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-hands-helping"></i></div>
+        <h3>Helpdesk IT</h3>
+        <p>Pengalaman pkl membantu install OS, troubleshoot laptop, dan IT Streaming.</p>
+        <span class="tag">#it-support</span>
+        <span class="tag">#reallife</span>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-draw-polygon"></i></div>
+        <h3>Web Portfolio</h3>
+        <p>Mengdesain web supaya playful dan kreatif!.</p>
+        <span class="tag">#frontend</span>
+        <span class="tag">#fun</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fun fact zone -->
+  <div class="funzone">
+    <div class="fun-text"><i class="fas fa-lightbulb"></i> Fun fact: Aku pernah membuat projek Microservice!</div>
+    <div class="fun-emoji">🤓🔌</div>
+  </div>
+
+  <!-- Tentang -->
+  <div id="tentang" style="margin: 2rem 0;">
+    <h2 class="section-title">📖 Tentangku</h2>
+    <p style="font-size: 1.1rem; max-width: 700px;">Aku Fahmi, anak SMK yang menyukai sama dunia IT. Dari awalnya hanya iseng "Hello World", sekarang ingin jadi Network/Software Engineer yang handal. <strong>#PastPresentFuture</strong></p>
+  </div>
+
+  <!-- FORM FORMSPREE (GANTI ENDPOINT URL NYA!) -->
+  <div class="form-section" style="margin: 3rem 0;">
+    <h2 class="section-title">📬 Kenalan yuk!</h2>
+    <p style="margin-bottom: 1.5rem; color: #5a4a3a;">Isi nama & email biar aku tahu kamu sudah mampir ✨</p>
+    
+    <!-- ⚠️⚠️⚠️ GANTI URL DI BAWAH INI DENGAN ENDPOINT FORMSPREE KAMU ⚠️⚠️⚠️ -->
+    <form action="https://formspree.io/f/xykbdjwj" method="POST" class="contact-form">
+      <div class="form-group">
+        <label for="name">Namamu <span style="color:#E67E22;">*</span></label>
+        <input type="text" id="name" name="name" placeholder="contoh: Bagas" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Emailmu <span style="color:#E67E22;">*</span></label>
+        <input type="email" id="email" name="email" placeholder="siap@example.com" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="message">Pesan (opsional)</label>
+        <textarea id="message" name="message" rows="3" placeholder="Kasih tau aku pendapatmu tentang web ini..."></textarea>
+      </div>
+      
+      <!-- Honeypot field (anti spam otomatis dari Formspree) -->
+      <input type="text" name="_gotcha" style="display:none">
+      
+      <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+        <i class="fas fa-paper-plane"></i> Kirim ✨
+      </button>
+    </form>
+  </div>
+
+  <!-- footer kontak -->
+  <div id="kontak" class="footer">
+    <div>
+      <p><i class="fas fa-envelope"></i> mialosky@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</p>
+    </div>
+    <div class="social-icons">
+      <a href="https://github.com/mialosky"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/fahmi-amrullah-549951312/?skipRedirect=true"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.instagram.com/mii_pahm13?igsh=Znk3enB2bzZuNXF3"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
